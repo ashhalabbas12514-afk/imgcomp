@@ -200,7 +200,12 @@ input[type=number]{width:110px}
 <nav class="sidebar" id="left_sidebar"><div class="sidebar-title">Menu</div></nav>
 <main class="main-content" id="main_workspace"><div id="panels"></div>
 <section class="page-panel" id="history_view" hidden><div class="row-head"><h2>History</h2><button class="action" id="clear_btn">Clear history</button></div><p>Kept in this browser. Images are not saved.</p><div id="history_list"></div></section>
-<section class="page-panel" id="updates_view" hidden><h2>Project Update Log</h2><ul><li><strong>December 28, 2026:</strong> Added single, batch and target size compression.</li></ul></section></main>
+<section class="page-panel" id="updates_view" hidden>
+    <h2>Project Update Log</h2>
+    <ul><li><strong>December 28, 2026:</strong> Added single, batch and target size compression.</li>
+    <li><strong>December 29, 2026:</strong> Increased Size limit from 20MB to 100MB, and changed the strict output file format from .webp to .jpg</li></ul>
+</section>
+</main>
 <div class="modal" id="clear_modal" role="dialog" aria-modal="true" hidden><div><p>Clear the history? This cannot be undone.</p><button id="clear_no">Cancel</button><button class="danger" id="clear_yes">Yes, clear</button></div></div>
 <script>const CFMT="<label>Save as <select name=\"type\"><option value=\"auto\">Auto (smallest safe choice)</option><option value=\"image/jpeg\">JPG</option><option value=\"image/webp\">WEBP</option><option value=\"image/png\">PNG</option></select></label>";
 const QUAL="<label>Quality <select name=\"q\"><option value=\"0.75\">Balanced</option><option value=\"0.9\">High</option><option value=\"0.5\">Small</option><option value=\"0.3\">Smallest</option></select></label>";
